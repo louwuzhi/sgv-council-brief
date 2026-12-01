@@ -16,6 +16,11 @@ h2 { font-size: 1.375rem; line-height: 1.4; margin: 2.5rem 0 .5rem; }
 h3 { font-size: 1.1875rem; line-height: 1.5; margin: 2rem 0 .25rem; }
 p { margin: .5rem 0; }
 .notice { margin: 1rem 0; padding: .5rem 0 .5rem 1rem; border-left: 3px solid var(--line); font-size: 1rem; }
+.tag { display: inline-block; margin-right: .5em; padding: 0 .5em; border: 1px solid var(--line); border-radius: .25rem;
+  font-size: .875rem; font-weight: 400; line-height: 1.6; color: var(--soft); background: #f4f1ea; white-space: nowrap; }
+.terms dt { margin-top: 1rem; font-weight: 700; }
+.terms dt small { font-weight: 400; margin-left: .4em; }
+.terms dd { margin: 0; }
 .meeting { padding: .25rem 0 1.25rem; border-bottom: 1px solid var(--line); }
 .meeting ul { padding-left: 1.2rem; margin: .5rem 0 0; }
 #english { margin-top: 3.5rem; padding-top: .5rem; border-top: 1px solid var(--line); }
