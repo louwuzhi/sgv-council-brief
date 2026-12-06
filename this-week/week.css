@@ -1,0 +1,13 @@
+/* this-week pages only */
+body { font-size: 1.25rem; }
+.group { margin-top: 2.25rem; }
+.item { margin: .9rem 0; padding: .6rem 1rem 1rem; border: 1px solid var(--line); border-radius: .5rem; background: #fff; }
+.item .when { margin: .25rem 0 0; font-size: 1.375rem; font-weight: 700; color: var(--link); line-height: 1.4; }
+.item h3 { margin: .25rem 0 0; font-size: 1.375rem; }
+.item .en { margin: 0 0 .4rem; font-size: 1rem; color: var(--soft); }
+.item ul { margin: .25rem 0; padding-left: 0; list-style: none; }
+.item li { margin: .3rem 0; }
+.item li b { font-weight: 700; margin-right: .3em; }
+.call { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .9rem; border: 1px solid var(--link); border-radius: 2rem; text-decoration: none; font-weight: 700; margin: .4rem .5rem 0 0; }
+.warn { margin: .6rem 0 0; padding: .35rem .7rem; background: #fdecea; border-radius: .35rem; font-size: 1.05rem; }
+.src { margin: .5rem 0 0; font-size: .9rem; color: var(--soft); line-height: 1.6; }
