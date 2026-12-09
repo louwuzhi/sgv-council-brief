@@ -11,3 +11,6 @@ body { font-size: 1.25rem; }
 .call { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .9rem; border: 1px solid var(--link); border-radius: 2rem; text-decoration: none; font-weight: 700; margin: .4rem .5rem 0 0; }
 .warn { margin: .6rem 0 0; padding: .35rem .7rem; background: #fdecea; border-radius: .35rem; font-size: 1.05rem; }
 .src { margin: .5rem 0 0; font-size: .9rem; color: var(--soft); line-height: 1.6; }
+.more { margin-top: .5rem; border-top: 0; }
+.more summary { min-height: 2.75rem; padding: .4rem 0; color: var(--link); font-size: 1.05rem; }
+.more ul { margin-top: 0; }

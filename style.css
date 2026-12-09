@@ -67,3 +67,9 @@ nav small { font-size: .8rem; }
 .rows strong { font-size: 1.25rem; }
 .rows .right { font-size: 1rem; color: var(--soft); text-align: right; }
 .rows a .right { color: var(--link); }
+.big.alt { margin-top: .75rem; background: #fff; color: var(--link); border: 2px solid var(--link); font-size: 1.25rem; }
+.big.alt small { color: var(--soft); }
+.useful { margin: 0 0 1rem; padding: .75rem 1rem; border-radius: .5rem; background: #f6efe6; font-size: 1.125rem; color: var(--text); }
+.useful button { min-height: 2.75rem; margin: .5rem .6rem 0 0; padding: 0 1.1rem; border: 1px solid var(--link); border-radius: 2rem;
+  background: #fff; color: var(--link); font: inherit; font-weight: 700; cursor: pointer; }
+.useful .thanks:not([hidden]) { display: inline-block; margin-top: .5rem; font-weight: 700; }
