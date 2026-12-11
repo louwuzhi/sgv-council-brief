@@ -72,4 +72,7 @@ nav small { font-size: .8rem; }
 .useful { margin: 0 0 1rem; padding: .75rem 1rem; border-radius: .5rem; background: #f6efe6; font-size: 1.125rem; color: var(--text); }
 .useful button { min-height: 2.75rem; margin: .5rem .6rem 0 0; padding: 0 1.1rem; border: 1px solid var(--link); border-radius: 2rem;
   background: #fff; color: var(--link); font: inherit; font-weight: 700; cursor: pointer; }
+.decision { margin: .75rem 0; padding: .6rem 0 .75rem; border-bottom: 1px solid var(--line); }
+.decision p { margin: .2rem 0; }
+.decision .vote { font-size: .95rem; color: var(--soft); }
 .useful .thanks:not([hidden]) { display: inline-block; margin-top: .5rem; font-weight: 700; }
