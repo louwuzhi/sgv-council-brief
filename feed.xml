@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hans">
-<title>圣盖博谷市议会简报 SGV Council Brief</title>
+<title>阿罕布拉·圣盖博·蒙特利公园简报 SGV Council Brief</title>
 <id>https://louwuzhi.github.io/sgv-council-brief/feed.xml</id>
 <link rel="self" type="application/atom+xml" href="https://louwuzhi.github.io/sgv-council-brief/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://louwuzhi.github.io/sgv-council-brief/index.html"/>
 <updated>2026-12-13T00:00:00Z</updated>
-<author><name>圣盖博谷市议会简报</name></author>
+<author><name>阿罕布拉·圣盖博·蒙特利公园简报</name></author>
 <entry>
 <title>2026年12月16日 蒙特利公园市议会例会</title>
 <id>https://louwuzhi.github.io/sgv-council-brief/monterey-park/2026-12-16.html</id>
