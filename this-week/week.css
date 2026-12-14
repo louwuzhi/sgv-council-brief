@@ -2,7 +2,7 @@
 body { font-size: 1.25rem; }
 .group { margin-top: 2.25rem; }
 .item { margin: .9rem 0; padding: .6rem 1rem 1rem; border: 1px solid var(--line); border-radius: .5rem; background: #fff; }
-.item .when { margin: .25rem 0 0; font-size: 1.375rem; font-weight: 700; color: var(--link); line-height: 1.4; }
+.item .when { word-break: keep-all; margin: .25rem 0 0; font-size: 1.375rem; font-weight: 700; color: var(--link); line-height: 1.4; }
 .item h3 { margin: .25rem 0 0; font-size: 1.375rem; }
 .item .en { margin: 0 0 .4rem; font-size: 1rem; color: var(--soft); }
 .item ul { margin: .25rem 0; padding-left: 0; list-style: none; }
@@ -14,3 +14,4 @@ body { font-size: 1.25rem; }
 .more { margin-top: .5rem; border-top: 0; }
 .more summary { min-height: 2.75rem; padding: .4rem 0; color: var(--link); font-size: 1.05rem; }
 .more ul { margin-top: 0; }
+.call .n { white-space: nowrap; }
